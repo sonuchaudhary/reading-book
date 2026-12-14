@@ -1,0 +1,5 @@
+com\bookverse\backend\entity\User.class
+com\bookverse\backend\BookverseBackendApplication.class
+com\bookverse\backend\controller\AuthController.class
+com\bookverse\backend\service\UserService.class
+com\bookverse\backend\repository\UserRepository.class

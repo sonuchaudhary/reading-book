@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Books - BookVerse</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                📚 BookVerse
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="#">Categories</a></li>
+                <!-- <li><a href="login.html">Login</a></li>
+                <li>
+                    <a href="signup.html" class="signup-btn">
+                        Sign Up
+                    </a>
+                </li> -->
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Books Page -->
+
+    <section class="books-page">
+
+        <h1>Explore Books</h1>
+
+        <p class="books-subtitle">
+            Find your favourite books and start reading.
+        </p>
+
+
+        <!-- Search -->
+
+        
+        <div class="search-box">
+
+           <input
+               type="text"
+               id="searchInput"
+                placeholder="Search books..."
+           >
+
+            <button onclick="searchBooks()">
+                 Search
+            </button>
+
+        </div>
+
+
+        <!-- Categories -->
+
+        
+        <div class="categories">
+
+           <button onclick="filterBooks('all')">
+               All
+           </button>
+
+           <button onclick="filterBooks('fiction')">
+               Fiction
+           </button>
+
+           <button onclick="filterBooks('education')">
+               Education
+           </button>
+
+           <button onclick="filterBooks('business')">
+               Business
+           </button>
+
+           <button onclick="filterBooks('self-help')">
+               Self Help
+           </button>
+
+        </div>
+
+
+        <!-- Books -->
+
+        <div class="book-container">
+
+
+            <!-- Book 1 -->
+
+            <div class="book-card" data-category="business">
+
+                <div class="book-image">
+                    📕
+                </div>
+
+                <h3>Rich Dad Poor Dad</h3>
+
+                <p>Robert Kiyosaki</p>
+
+                <span class="paid">
+                    paid
+                </span>
+
+                <a href="book-details.html">
+                   <button onclick="buyBook()">
+                       Buy Now
+                   </button>
+                </a>
+                    
+                
+
+            </div>
+
+
+            <!-- Book 2 -->
+
+            <div class="book-card" data-category="fiction">
+
+                <div class="book-image">
+                    📗
+                </div>
+
+                <h3>Gunahon Ka Devta</h3>
+
+                <p>Dharamvir Bharati</p>
+
+                <span class="paid">
+                    Paid
+                </span>
+
+                <button>
+                    View Book
+                </button>
+
+            </div>
+
+
+            <!-- Book 3 -->
+
+            <div class="book-card" data-category="fiction">
+
+                <div class="book-image">
+                    📘
+                </div>
+
+                <h3>The Alchemist</h3>
+
+                <p>Paulo Coelho</p>
+
+                <span class="free">
+                    Free
+                </span>
+
+                <a href="read-book.html">
+                   <button onclick="readFreeBook()">
+                        Read Now
+                   </button>
+                </a>
+                
+
+            </div>
+
+
+            <!-- Book 4 -->
+
+            <div class="book-card" data-category="self-help">
+
+                <div class="book-image">
+                    📙
+                </div>
+
+                <h3>Atomic Habits</h3>
+
+                <p>James Clear</p>
+
+                <span class="paid">
+                    Paid
+                </span>
+
+                <button>
+                    View Book
+                </button>
+
+            </div>
+
+
+            <!-- Book 5 -->
+
+            <div class="book-card" data-category="business">
+
+                <div class="book-image">
+                    📔
+                </div>
+
+                <h3>Think and Grow Rich</h3>
+
+                <p>Napoleon Hill</p>
+
+                <span class="free">
+                    Free
+                </span>
+
+                <button>
+                    Read Now
+                </button>
+
+            </div>
+
+
+            <!-- Book 6 -->
+
+            <div class="book-card">
+
+                <div class="book-image">
+                    📓
+                </div>
+
+                <h3>Wings of Fire</h3>
+
+                <p>A. P. J. Abdul Kalam</p>
+
+                <span class="free">
+                    Free
+                </span>
+
+                <button>
+                    Read Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            
+        </p>
+
+    </footer>
+    <script src="js/script.js"></script>
+
+
+
+</body>
+
+</html>

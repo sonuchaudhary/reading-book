@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up - BookVerse</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                📚 BookVerse
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <section class="auth-section">
+
+        <div class="auth-box">
+
+            <h1>Create Account</h1>
+
+            <p>Join BookVerse and start reading.</p>
+
+            <form id="signupForm">
+
+                <label>Full Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label>Email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create password"
+                    minlength="6"
+                    required
+                >
+
+                <label>Confirm Password</label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm password"
+                    required
+                >
+
+                <button type="submit" id="signupBtn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <p class="auth-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+    </footer>
+
+    <script>
+
+        const signupForm = document.getElementById("signupForm");
+
+        signupForm.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirmPassword").value;
+
+            const message = document.getElementById("message");
+            const signupBtn = document.getElementById("signupBtn");
+
+            if (password !== confirmPassword) {
+                message.textContent = "Passwords do not match!";
+                return;
+            }
+
+            const userData = {
+                name: name,
+                email: email,
+                password: password
+            };
+
+            try {
+
+                signupBtn.disabled = true;
+                signupBtn.textContent = "Creating Account...";
+
+                const response = await fetch(
+                    "http://localhost:8080/api/auth/signup",
+                    {
+                        method: "POST",
+
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+
+                        body: JSON.stringify(userData)
+                    }
+                );
+
+                const result = await response.text();
+
+                message.textContent = result;
+
+                if (result.trim() === "Registration successful!") {
+                    sessionStorage.setItem("loggedInUser", name);
+                    localStorage.setItem("bookverseUserName", name);
+                    signupForm.reset();
+
+                    setTimeout(function() {
+                      window.location.href = "index.html";
+                    }, 1000);
+                }
+
+            } catch (error) {
+
+                message.textContent =
+                    "Server connection failed! Please try again.";
+
+                console.error(error);
+
+            } finally {
+
+                signupBtn.disabled = false;
+                signupBtn.textContent = "Create Account";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

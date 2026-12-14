@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookVerse - Read Books Online</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                📚 BOOKVERSE
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="my-books.html">My Books</a></li>
+                <li><a href="#">Categories</a></li>
+
+                <li id="loginItem">
+                    <a href="login.html">Login</a>
+                </li>
+
+                <li id="signupItem">
+                    <a href="signup.html" class="signup-btn">Sign Up</a>
+                </li>
+
+                <!-- User name and Logout -->
+                <li id="userItem" hidden>
+                    <span id="userName"></span>
+                    <button type="button" id="logoutBtn">Logout</button>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Read. Learn. Explore.</h1>
+
+            <p>
+                Discover thousands of books and read your
+                favourite stories online.
+            </p>
+
+            <button>
+                <a href="books.html">Explore Books</a>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Popular Books -->
+    <section class="books-section">
+
+        <h2>Popular Books</h2>
+
+        <div class="book-container">
+
+            <!-- Book 1 -->
+            <div class="book-card">
+                <div class="book-image">📕</div>
+                <h3>Rich Dad Poor Dad</h3>
+                <p>Robert Kiyosaki</p>
+                <span class="paid">paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 2 -->
+            <div class="book-card">
+                <div class="book-image">📗</div>
+                <h3>Gunahon Ka Devta</h3>
+                <p>Dharamvir Bharati</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 3 -->
+            <div class="book-card">
+                <div class="book-image">📘</div>
+                <h3>The Alchemist</h3>
+                <p>Paulo Coelho</p>
+                <span class="free">Free</span>
+                <button>Read Now</button>
+            </div>
+
+            <!-- Book 4 -->
+            <div class="book-card">
+                <div class="book-image">📙</div>
+                <h3>Wings of Fire</h3>
+                <p>A.P.J. Abdul Kalam</p>
+                <span class="free">Free</span>
+                <button>Read Now</button>
+            </div>
+
+            <!-- Book 5 -->
+            <div class="book-card">
+                <div class="book-image">📔</div>
+                <h3>The Blue Umbrella</h3>
+                <p>Ruskin Bond</p>
+                <span class="free">Free</span>
+                <button>Read Now</button>
+            </div>
+
+            <!-- Book 6 -->
+            <div class="book-card">
+                <div class="book-image">📒</div>
+                <h3>The Secret</h3>
+                <p>Rhonda Byrne</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 7 -->
+            <div class="book-card">
+                <div class="book-image">📚</div>
+                <h3>The Power of Your Subconscious Mind</h3>
+                <p>Joseph Murphy</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 8 -->
+            <div class="book-card">
+                <div class="book-image">📕</div>
+                <h3>Malgudi Days</h3>
+                <p>R. K. Narayan</p>
+                <span class="free">Free</span>
+                <button>Read Now</button>
+            </div>
+
+            <!-- Book 9 -->
+            <div class="book-card">
+                <div class="book-image">📘</div>
+                <h3>The Fault in Our Stars</h3>
+                <p>John Green</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 10 -->
+            <div class="book-card">
+                <div class="book-image">📗</div>
+                <h3>Harry Potter</h3>
+                <p>J. K. Rowling</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 11 -->
+            <div class="book-card">
+                <div class="book-image">📙</div>
+                <h3>The Monk Who Sold His Ferrari</h3>
+                <p>Robin Sharma</p>
+                <span class="free">Free</span>
+                <button>Read Now</button>
+            </div>
+
+            <!-- Book 12 -->
+            <div class="book-card">
+                <div class="book-image">📔</div>
+                <h3>The Psychology of Money</h3>
+                <p>Morgan Housel</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 13 -->
+            <div class="book-card">
+                <div class="book-image">📒</div>
+                <h3>Ikigai</h3>
+                <p>Hector Garcia</p>
+                <span class="free">Free</span>
+                <button>Read Now</button>
+            </div>
+
+            <!-- Book 14 -->
+            <div class="book-card">
+                <div class="book-image">📚</div>
+                <h3>The 7 Habits of Highly Effective People</h3>
+                <p>Stephen R. Covey</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 15 -->
+            <div class="book-card">
+                <div class="book-image">📕</div>
+                <h3>Five Point Someone</h3>
+                <p>Chetan Bhagat</p>
+                <span class="free">Free</span>
+                <button>Read Now</button>
+            </div>
+
+            <!-- Book 16 -->
+            <div class="book-card">
+                <div class="book-image">📘</div>
+                <h3>The Guide</h3>
+                <p>R. K. Narayan</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 17 -->
+            <div class="book-card">
+                <div class="book-image">📗</div>
+                <h3>The Intelligent Investor</h3>
+                <p>Benjamin Graham</p>
+                <span class="paid">Paid</span>
+                <button>View Book</button>
+            </div>
+
+            <!-- Book 18 -->
+            <div class="book-card">
+                <div class="book-image">📙</div>
+                <h3>A Brief History of Time</h3>
+                <p>Stephen Hawking</p>
+                <span class="free">Free</span>
+                <button>Read Now</button>
+            </div>
+
+            <!-- Book 19: Think and Grow Rich -->
+            <div class="book-card">
+                <div class="book-image">📘</div>
+                <h3>Think and Grow Rich</h3>
+                <p>Napoleon Hill</p>
+                <span class="free">Free</span>
+
+                <button type="button"
+                    onclick="window.open('pdf/think-and-grow-rich.pdf', '_blank')">
+                    Read Now
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+    </footer>
+
+
+    <!-- Navbar Login Script -->
+    <script>
+
+        const loggedInUser = sessionStorage.getItem("loggedInUser");
+        const savedName = localStorage.getItem("bookverseUserName");
+
+        const loginItem = document.getElementById("loginItem");
+        const signupItem = document.getElementById("signupItem");
+        const userItem = document.getElementById("userItem");
+        const userName = document.getElementById("userName");
+        const logoutBtn = document.getElementById("logoutBtn");
+
+        if (loggedInUser && savedName) {
+
+            loginItem.hidden = true;
+            signupItem.hidden = true;
+            userItem.hidden = false;
+
+            userName.textContent = "Welcome, " + savedName;
+
+        }
+
+        logoutBtn.addEventListener("click", function() {
+
+            sessionStorage.removeItem("loggedInUser");
+
+            window.location.href = "index.html";
+
+        });
+
+    </script>
+
+</body>
+</html>
